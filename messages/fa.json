@@ -1,0 +1,18 @@
+{
+  "auth": {
+    "login": "ورود",
+    "register": "ثبت‌ نام",
+    "email": "ایمیل",
+    "password": "رمز عبور",
+    "submit": "ارسال",
+    "forgotPassword": "رمز عبور را فراموش کرده‌اید؟",
+    "rememberMe": "مرا به خاطر بسپار"
+  },
+  "common": {
+    "welcome": "خوش آمدید",
+    "language": "زبان",
+    "theme": "تم",
+    "dark": "تاریک",
+    "light": "روشن"
+  }
+}
